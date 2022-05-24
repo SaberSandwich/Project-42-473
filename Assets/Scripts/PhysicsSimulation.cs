@@ -156,15 +156,18 @@ public class PhysicsSimulation : MonoBehaviour
             // Note: In Unity, a plane's actual size is its inspector values times 10.
 
             // TODO: Detect sphere collision with a plane collider
+
+
+            // Generally, when the sphere is moving on the plane, the restitution alone is not enough
+            // to counter gravity and the ball will eventually sink. We solve this by ensuring that
+            // the ball stays above the plane.
             if (collisionOccurred)
             {
-                // Generally, when the sphere is moving on the plane, the restitution alone is not enough
-                // to counter gravity and the ball will eventually sink. We solve this by ensuring that
-                // the ball stays above the plane.
                 // TODO: Follow these steps to ensure the sphere always on top of the plane.
                 //   1. Find the new localPos of the ball that is always on the plane
                 //   2. Convert the localPos to worldPos
                 //   3. Update the sphere's position with the new value
+            }
         }
 
 
