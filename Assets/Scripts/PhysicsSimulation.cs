@@ -161,7 +161,7 @@ public class PhysicsSimulation : MonoBehaviour
             // Generally, when the sphere is moving on the plane, the restitution alone is not enough
             // to counter gravity and the ball will eventually sink. We solve this by ensuring that
             // the ball stays above the plane.
-            if (collisionOccurred)
+            if (collisionOccurred && isEntering)
             {
                 // TODO: Follow these steps to ensure the sphere always on top of the plane.
                 //   1. Find the new localPos of the ball that is always on the plane

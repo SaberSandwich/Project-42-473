@@ -372,8 +372,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   emitter: {fileID: 720668902}
   sphereGameObject: {fileID: 6836047560809161130, guid: b8c14af6c1e09d6439f6489e612df375, type: 3}
-  mass: 1
-  scale: 1
+  mass: 5
+  scale: 3
   period: 0.7
   initialVelocity: {x: 0, y: 0, z: 0}
   constantF: {x: 0, y: -20, z: 0}
@@ -513,7 +513,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9031805489345966420, guid: 40c53a04e1dfbbd40be69582803847ce, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.65
+      value: 1.07
       objectReference: {fileID: 0}
     - target: {fileID: 9031805489345966420, guid: 40c53a04e1dfbbd40be69582803847ce, type: 3}
       propertyPath: m_LocalPosition.y
@@ -521,7 +521,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9031805489345966420, guid: 40c53a04e1dfbbd40be69582803847ce, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.21
+      value: -0.82
       objectReference: {fileID: 0}
     - target: {fileID: 9031805489345966420, guid: 40c53a04e1dfbbd40be69582803847ce, type: 3}
       propertyPath: m_LocalRotation.w
