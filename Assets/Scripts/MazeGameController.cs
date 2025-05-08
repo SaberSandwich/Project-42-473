@@ -52,7 +52,7 @@ namespace MazeGameScripts
             };
             
             // Get all colliders
-            _colliders = FindObjectsOfType<CustomCollider>();
+            _colliders = Object.FindObjectsByType<CustomCollider>(FindObjectsSortMode.None);
             
             // Initialize player
             _ball = new Sphere(mass, 1, _startPos, Vector3.zero, playerGameObject);

@@ -37,7 +37,7 @@ public class PhysicsSimulation : MonoBehaviour
     {
         _numSpheres = 0;
         _sphereIndex = 0;
-        _colliders = FindObjectsOfType<CustomCollider>();
+        _colliders = FindObjectsByType<CustomCollider>(FindObjectsSortMode.None);
         _spheres = new List<Sphere>();
 
         _constantForce = new ConstantForce(constantF);
